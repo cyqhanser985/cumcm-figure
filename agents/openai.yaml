@@ -1,0 +1,6 @@
+interface:
+  display_name: "CUMCM Figure"
+  short_description: "Song-font figures with claim, source and QA built in"
+  default_prompt: "Use $cumcm-figure to turn my results into publication-grade Song-font figures: pick a fig_recipes family, export through fig_kit.save(), and give me the claim, data source, body anchor and caption for each figure."
+policy:
+  allow_implicit_invocation: true
